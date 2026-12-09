@@ -1,0 +1,59 @@
+:root {
+    --color-bg: #0D121C;
+    --color-surface: #1C2333;
+    --color-footer: #1E293B;
+    --color-accent: #D6F98A;
+    --color-text: #FFFFFF; 
+    --color-muted: #8A93A6;
+    --color-on-accent: #0D121C;
+    --color-error: #FF6B6B;
+}
+
+body{
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-weight: 400px;
+}
+
+.navbar{
+    background-color: var(--color-bg);
+    color: var(--color-text);
+}
+
+h1, h2, h3{
+    color: var(--color-text);
+    font-weight: 700px;
+}
+
+p{
+    font-weight: 400px;
+}
+
+.btn{
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+}
+
+.hero {
+    margin-top: 180px;
+}
+
+.formulario {
+    width: 400px;
+    max-width: 90%;
+}
+.formulario input{
+    background-color: #0D121C;
+}
+.formulario button{
+    background-color: var(--color-accent);
+}
+
+.Nosotros{
+    margin-top: 180px;
+}
+
+a{
+    text-decoration: none;
+    color: var(--color-text);
+}

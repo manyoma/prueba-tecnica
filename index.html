@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">Valhalla</a>
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menu"
+            aria-controls="menu"
+            aria-expanded="false"
+            aria-label="Abrir menú"
+        >
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#inicio">Inicio</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">Nosotros</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#services">Servicios</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#faq">Preguntas</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#testimonials">Testimonios</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main>
+<section class="hero text-center py-9 " id="inicio">
+    <h1 class="fw-bold">Soluciones inteligentes para hacer crecer tu negocio en línea</h1>
+    <p>
+        Auditamos tu código, detectamos riesgos antes de que lleguen a
+        producción y te ayudamos a lanzar software confiable
+    </p>
+    <div class="position-relative mx-auto formulario">
+        <input
+            type="email"
+            class="form-control rounded-9 py-3 pe-5"
+            placeholder="Ingresa tu correo"
+            required>
+        <button
+            type="submit"
+            class="btn position-absolute rounded-9 top-50 end-0 translate-middle-y me-2">
+                Suscribirme
+            </button>
+        </div>
+    </section>
+
+<section class="Nosotros py-4" id="about">
+<div class="container">
+    <div class="row">
+        <div class="col-12 col-md-6 p-4">
+                <h2>El mejor lugar para auditar tu software</h2>
+
+                <p>
+                    Combinamos revisiones humanas y herramientas automáticas
+                    para encontrar errores, vulnerabilidades y deuda técnica.
+                    Te entregamos un reporte claro, con prioridades y pasos
+                    concretos para corregir.
+                </p>
+                    <a href="#services" class="btn ">Conoce más</a>
+        </div>
+
+        <div class="col-12 col-md-6 p-4">
+            <img src="Animated Nighttime Coding Loop.gif" alt=""Persona de nuestro equipo solucionando problemas>
+        </div>
+    </div>
+</div>
+</section>
+<section class="Nosotros py-4" id="services">
+<div class="container">
+    <div class="row">
+        <div class="col-12 col-md-6  p-4">
+                <h2>Acompañamos a equipos en toda Latinoamérica</h2>
+
+                <p>
+                    Startups, agencias y áreas de TI confían en nosotros para mantener su software sano
+                    mientras crecen
+                </p>
+        </div>
+        <div class="col-12 col-md-6 p-4">
+        <ul>
+            <li>Publicación</li>
+            <p>Planea, revisa y publica cada versión con controles de calidad automáticos</p>
+            <li>Analítica</li>
+            <p>Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender</p>
+            <li>Acompañamiento</li>
+            <p>Un auditor asignado resuelve tus dudas y revisa contigo cadahallazgo.</p>
+        </ul>
+        </div>
+    </div>
+</div>
+
+<section id="faq" class="py-5 mt-5">
+    <div class="container">
+        <div class="row">
+            <div class=" col-12 col-md-8">
+        <div class="text-center mb-5">
+            <h2>Preguntas frecuentes</h2>
+            <p class="text-secondary">
+                Resolvemos algunas de las dudas más comunes sobre nuestros servicios.
+            </p>
+        </div>
+        <div class="row justify-content-center">
+            <div class="col-12 col-lg-8">
+
+                <div class="accordion" id="preguntas">
+                    <div class="accordion-item bg-dark border-secondary">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed bg-dark text-white"
+                                type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#pregunta1">
+                                ¿Cómo me registro en el servicio?
+                            </button>
+                        </h3>
+
+                        <div id="pregunta1" class="accordion-collapse collapse"
+                            data-bs-parent="#preguntas">
+                            <div class="accordion-body text-secondary">
+                                Déjanos tu correo y un asesor te contactará en menos de 24 horas.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item bg-dark border-secondary">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed bg-dark text-white"
+                                type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#pregunta2">
+                                ¿Qué debo preparar antes de empezar?
+                            </button>
+                        </h3>
+
+                        <div id="pregunta2" class="accordion-collapse collapse"
+                            data-bs-parent="#preguntas">
+                            <div class="accordion-body text-secondary">
+                                Acceso de lectura a tu repositorio y una breve descripción de tu producto.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item bg-dark border-secondary">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed bg-dark text-white"
+                                type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#pregunta3">
+                                ¿Mi empresa necesita un equipo técnico propio?
+                            </button>
+                        </h3>
+
+                        <div id="pregunta3" class="accordion-collapse collapse"
+                            data-bs-parent="#preguntas">
+                            <div class="accordion-body text-secondary">
+                                No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades.
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+</div>
+        <div class="col-12 col-md-4">
+        <div class="row justify-content-center mt-5">
+            <div class="col-12 col-lg-10">
+
+                <div class="text-center rounded-4 p-4 p-md-5">
+
+                    <h2 class="text-white">
+                        ¿Cómo podemos ayudarte?
+                    </h2>
+
+                    <p class="text-secondary mt-3">
+                        Suscríbete a nuestro boletín y recibe novedades
+                        sobre seguridad y buenas prácticas.
+                    </p>
+
+                    <form class="mx-auto mt-4" style="max-width: 450px;">
+
+                        <div class="input-group">
+                            <input
+                                type="email"
+                                class="form-control py-3"
+                                placeholder="Ingresa tu correo"
+                                aria-label="Correo electrónico"
+                                required
+                            >
+
+                            <button class="btn px-4" type="submit">
+                                Suscribirme
+                            </button>
+                        </div>
+
+                    </form>
+
+                </div>
+            </div>
+        </div>
+        </div>
+        </div>
+    </div>
+</section>
+        <footer class="text-center p-3 mt-4">
+        <p>© 2026 Valhalla. Todos los derechos reservados.</p>
+        <a href="#inicio">Inicio</a>
+        <a href="#about">Nosotro</a>
+        <a href="#services">Servicios</a>
+    </footer>
+
+</main>
+    <script
+      type="module"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
